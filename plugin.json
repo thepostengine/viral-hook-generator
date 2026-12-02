@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "viral-hook-generator",
+  "version": "0.1.0",
+  "description": "Generate, rewrite, and evaluate social media openings. Choose from original hook frameworks, tune each opening to the platform and language, and keep claims tied to what the content can show.",
+  "author": {
+    "name": "Le Moteur du Contenu",
+    "url": "https://github.com/Le-moteur-du-contenu/viral-hook-generator"
+  },
+  "license": "proprietary-free-to-use",
+  "homepage": "https://github.com/Le-moteur-du-contenu/viral-hook-generator",
+  "repository": "https://github.com/Le-moteur-du-contenu/viral-hook-generator",
+  "keywords": [
+    "ai-skills",
+    "claude-code",
+    "codex",
+    "content-creation",
+    "hook-generator",
+    "social-media",
+    "viral-hooks"
+  ]
+}

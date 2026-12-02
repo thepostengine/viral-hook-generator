@@ -26,6 +26,8 @@ The bundled library contains 112 original hook frameworks.
 - **Claude Code** — Copy the unpacked skill folder to your project at `.claude/skills/viral-hook-generator`. Start a project session and run `/viral-hook-generator`.
 - **Claude.ai** — With code execution enabled, upload the skill ZIP under Customize → Skills, enable it, and try the example prompt.
 - **Skills CLI** — From your project run `npx skills add Le-moteur-du-contenu/viral-hook-generator --skill viral-hook-generator -a codex -a claude-code`. If you use the CLI, review its optional telemetry settings.
+- **Gemini CLI** — After `gemini-extension.json` is on the default branch, run `gemini extensions install https://github.com/Le-moteur-du-contenu/viral-hook-generator --ref main`. Do not install the existing v0.1.0 release archive. Gallery indexing is not claimed until a public listing is verified.
+- **Codex custom marketplace** — `codex plugin marketplace add Le-moteur-du-contenu/marketing-ai-skills` after `.agents/plugins/marketplace.json` is published. This is not official OpenAI directory acceptance.
 
 ## Skills.sh
 
