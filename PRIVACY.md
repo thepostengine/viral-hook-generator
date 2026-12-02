@@ -1,0 +1,3 @@
+# Privacy and security
+
+This skill contains Markdown instructions, reference material, and an optional HTML report. The report’s one script only copies text, filters the current page, pages through local results, remembers favorites in the current browser tab, and exports Markdown. It does not retrieve URLs. Research happens only in the AI host the user chooses, and only for a source the user asks to analyze. Your selected AI provider processes the text and files you choose to submit under its terms and privacy policies. Use a redacted brief for sensitive work. The optional website links use referral tags and open only if you click them. The report does not send your text to either business.

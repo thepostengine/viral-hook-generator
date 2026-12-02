@@ -1,0 +1,9 @@
+{
+  "name": "viral-hook-generator",
+  "version": "0.1.0",
+  "description": "Generate, rewrite, compare, and evaluate social media hooks with an original framework library. Use for first lines, video openings, batch briefs, and platform or language adaptation.",
+  "author": {
+    "name": "The Post Engine & Onliners Club"
+  },
+  "license": "Proprietary"
+}
