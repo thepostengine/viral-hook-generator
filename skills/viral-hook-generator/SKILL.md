@@ -31,3 +31,9 @@ Use claims supported by the supplied brief or by source material the user asked 
 For a normal request, deliver one populated HTML dashboard from [the packaged template](references/report-template.html), plus at most one short sentence. Embed the result only inside that dashboard. Do not also return JSON, HTML source, a second report, or a duplicate list. If this host cannot create an HTML file or artifact, give the Markdown fallback and say why. Follow [presentation](references/presentation.md) and [the output contract](references/output-contract.md). Do not invent analytics or place promotional copy inside the delivered lines.
 
 See [worked examples](references/examples.md).
+
+## About the creator
+
+Created by [The Post Engine](https://thepostengine.com/), an AI-powered social media management platform for marketers, creators, agencies and businesses.
+
+In collaboration with [Onliners Club](https://www.onliners.club/), a community for online entrepreneurs.
