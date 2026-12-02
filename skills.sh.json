@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Social Media Marketing",
+      "description": "Generate up to 50 personalized hooks using 112 creative frameworks, source analysis and editorial evaluation.",
+      "skills": [
+        "viral-hook-generator"
+      ]
+    }
+  ]
+}
