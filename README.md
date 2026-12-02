@@ -31,6 +31,8 @@ The bundled library contains 112 original hook frameworks.
 
 The repository root includes `skills.sh.json`. It groups this skill on a Skills.sh repository page. It does not change the skill files or the installation command. A public Skills.sh listing is separate and is not claimed until that page is verified.
 
+Verified listing: https://skills.sh/Le-moteur-du-contenu/viral-hook-generator/viral-hook-generator
+
 ## Public preview
 
 This is the initial public preview. The factory regression suite and local package tests were run on this build. An earlier Claude.ai session tested the packages from before the final corrections. Corrected package was not executed in Codex, Claude Code, or Claude.ai. Those hosts are not verified for this preview. Official OpenAI and Anthropic directory submission is separate and is not part of this release. A later stable release still requires a new execution on each host.
