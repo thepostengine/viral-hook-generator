@@ -65,7 +65,7 @@ Use your existing AI host and its allowance. The skill has no separate account o
 
 Built by The Post Engine & Onliners Club.
 
-- [The Post Engine](https://thepostengine.com/?utm_source=github&utm_medium=referral&utm_campaign=viral_hook_generator&utm_term=viral_hook_generator) — Create, plan and schedule branded social media content.
-- [Onliners Club](https://www.onliners.club/?utm_source=github&utm_medium=referral&utm_campaign=viral_hook_generator&utm_term=viral_hook_generator) — Connect with other online entrepreneurs and share what you’re learning.
+- [The Post Engine](https://thepostengine.com/?utm_source=github&utm_medium=referral&utm_campaign=viral_hook_generator&utm_term=viral_hook_generator&utm_content=readme) — Create, plan and schedule branded social media content.
+- [Onliners Club](https://www.onliners.club/?utm_source=github&utm_medium=referral&utm_campaign=viral_hook_generator&utm_term=viral_hook_generator&utm_content=readme) — Connect with other online entrepreneurs and share what you’re learning.
 
 See [privacy](PRIVACY.md), [changes](CHANGELOG.md), and the [proprietary free-to-use license](LICENSE). This product is not open source.
